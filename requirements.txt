@@ -1,0 +1,9 @@
+opencv-python
+numpy
+pandas
+matplotlib
+scikit-learn
+tensorflow       # Framework Deep Learning utama
+mediapipe        # Opsional: Sangat bagus untuk validasi postur (skeleton)
+pillow
+tqdm             # Untuk loading bar saat training
